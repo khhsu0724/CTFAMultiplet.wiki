@@ -26,7 +26,7 @@ Below are description of inputs, and examples <br />
   Similar to `SC2`, but this set of parameters represents the exchange Slater integrals for \(l = 2\) in the core-hole state.
 
 - **FG = 4.5 4.315 5.807 2.454**
-  - **F<sup>0<\sup>,G<sup>1<\sup>,F<sup>2<\sup>,G<sup>3<\sup>**  
+  - **F<sup>0</sup>,G<sup>1</sup>,F<sup>2</sup>,G<sup>3</sup>**  
     *No defaults* <br />
   Represents a set of values for the \(F\) integrals used in the computational model.
 
@@ -39,7 +39,7 @@ Below are description of inputs, and examples <br />
   - **Crystal field splitting parameters**  
     *No defaults* <br />
   Defines the crystal field parameters *in hole language* <br />
-  d<sub>x<sup>2<\sup>_y<sup>2<\sup><\sub>
+  d<sub>x<sup>2</sup>_y<sup>2</sup></sub>
 
 - **tpd = 0.6**
   - **Hopping parameter between transition metal and ligand (eV)**  

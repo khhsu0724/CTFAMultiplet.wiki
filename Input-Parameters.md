@@ -178,6 +178,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
     *default = 1e-8* <br />
    Specify the number if `solver = 4` and RIXS is enabled. <br />
    **Important:** This is specifically the **squared norm** of the residual vector
+   *TODO: Jacobi preconditioner doesn't seem to work well here, any other options..?*
 
 - **Edge = L**
   - **Absorption edge**  

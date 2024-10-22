@@ -1,1 +1,133 @@
-Test
+## &CONTROL Section
+
+- **SO = 9.76**
+  - **Spin orbit coupling (eV)**  
+  Specifies the strength of spin-orbit coupling in electron volts (eV). This affects the interaction between a particle's spin and its orbital motion.
+  
+- **SC1 = 1.0 0 0.1**
+  - **F_0,2 for l = 1**  
+  A set of Slater integrals for the orbital angular momentum quantum number l = 1. The first value represents \(F_0\), the second and third values are \(F_2\).
+
+- **SC2 = 4.5 0 0.189453 0 0.013078**
+  - **F_0,2,4 for l = 2**  
+  A set of Slater integrals for the orbital angular momentum quantum number l = 2, representing \(F_0\), \(F_2\), and \(F_4\) values.
+
+- **SC2EX = 4.5 0 0.202367 0 0.013981**
+  - **Exchange Slater integrals for l = 2**  
+  Similar to `SC2`, but this set of parameters represents the exchange Slater integrals for \(l = 2\).
+
+- **FG = 4.5 4.315 5.807 2.454**
+  - **F values for Slater integrals**  
+  Represents a set of values for the \(F\) integrals used in the computational model.
+
+- **HFscale = 1.0**
+  - **Hartree-Fock scaling factor**  
+  Defines the scaling factor for the Hartree-Fock method calculations. Default is `1.0`.
+
+- **CF = 0 0 1.2 1.2 1.2**
+  - **Crystal field splitting parameters**  
+  Defines the crystal field parameters, which affect the electronic structure in materials.
+
+- **tpd = 0.6**
+  - **Hopping parameter between transition metal and ligand (eV)**  
+  Represents the hopping parameter \(t_{pd}\) between a transition metal and its ligand in electron volts.
+
+- **tpp = 0**
+  - **Hopping parameter between ligands (eV)**  
+  The hopping parameter \(t_{pp}\) between ligands, defined in electron volts.
+
+- **MLCT = 3.5**
+  - **Metal-to-ligand charge transfer energy (eV)**  
+  Specifies the energy related to metal-to-ligand charge transfer.
+
+- **TPDZR = 1**
+  - **Zr-related hopping parameter**  
+  Defines the hopping parameter related to Zr atoms.
+
+- **DIAG = 4**
+  - **Diagonalization method selector**  
+  Specifies the type of diagonalization method to use. The value `4` indicates a specific diagonalization technique.
+
+- **EXNEV = 4500**
+  - **Excited state maximum number of eigenvalues**  
+  Defines the maximum number of eigenvalues to compute for excited states. 
+
+- **GSNEV = 1000**
+  - **Ground state maximum number of eigenvalues**  
+  Specifies the number of eigenvalues for the ground state calculation.
+
+- **OVERWRITE = True**
+  - **Overwrite photon file**  
+  If set to `True`, allows overwriting of existing photon files in the directory.
+
+---
+
+## &CELL Section
+
+- **Coordination = "Square Planar"**
+  - **Coordination geometry**  
+  Defines the coordination geometry of the atomic sites. The default is no coordination, but in this case, it's "Square Planar."
+
+- **Sites = 1**
+  - **Number of atomic sites**  
+  Specifies the number of atomic sites. The default value is 1.
+
+- **Holes = 3**
+  - **Number of holes**  
+  Defines the number of electronic holes in the system.
+
+---
+
+## &PHOTON Section
+
+- **XAS = false**
+  - **X-ray absorption spectrum flag**  
+  If set to `true`, computes the X-ray absorption spectrum (XAS).
+
+- **RIXS = true**
+  - **Resonant inelastic X-ray scattering flag**  
+  If set to `true`, computes the resonant inelastic X-ray scattering (RIXS) spectrum.
+
+- **pvin = 1 0 0**
+  - **Polarization vector for incident photons**  
+  Defines the polarization vector for incident photons. The values represent the vector components in the x, y, and z directions.
+
+- **pvout = 0 1 0**
+  - **Polarization vector for outgoing photons**  
+  Defines the polarization vector for outgoing photons. The values represent the vector components in the x, y, and z directions.
+
+- **epsloss = 1**
+  - **Energy loss (eV)**  
+  Specifies the energy loss in the RIXS spectrum in electron volts.
+
+- **epsab = 0.1**
+  - **Energy absorption (eV)**  
+  Specifies the energy absorption width in electron volts.
+
+- **solver = 4**
+  - **Solver method**  
+  Specifies the solver method to use. `4` corresponds to a particular solver type.
+
+- **Edge = L**
+  - **Absorption edge**  
+  Specifies the absorption edge to be used in the XAS or RIXS calculations. `L` refers to the L-edge.
+
+- **NEDOS = 2000**
+  - **Number of energy bins**  
+  Defines the number of bins for either the XAS or RIXS calculation, depending on which is enabled.
+
+- **AB = -25 25**
+  - **Energy range (eV)**  
+  Specifies the energy range for the spectrum, in electron volts.
+
+- **ABMAX = 30**
+  - **Maximum energy**  
+  Sets an auto-determined start for the energy range, overriding the `AB` value.
+
+- **INCIDENT = -1 1 2**
+  - **Incident energy configuration**  
+  Specifies the start, end, and number of points for the incident photon energy.
+
+- **EM = 8**
+  - **Maximum energy loss (eV)**  
+  Sets the maximum energy loss in electron volts for the spectrum calculation.

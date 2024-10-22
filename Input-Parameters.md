@@ -123,9 +123,9 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
     *default = none* <br />
   Defines the number of holes in the system.
 
-- **HYBMAT = 3**
+- **HYBMAT = ""**
   - **Custom hybridization matrix, input with filepath**  
-    *default = none* <br />
+    *default = ""* <br />
   See tmat-example.txt for example and how to use.
 ---
 

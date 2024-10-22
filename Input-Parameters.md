@@ -75,6 +75,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **sigpi = 0.5**
   - **Bonding strength ration between sigma and pi bonds**  
     *defaults = 0.5* <br />
+   Modifies the value of `tpp` depends on the bond.
 
 - **DIAG = 4**
   - **Diagonalization method selector**  

@@ -1,7 +1,7 @@
-This code uses QuantumEspresso style inputs, where a section is denoted by &, and comments are # <br />
+This code uses QuantumEspresso style inputs. Below are description of inputs, and examples <br />
+- where a section is denoted by &, and comments are # <br />
 - The code won't check for input titles that are not described below, so please be careful! <br />
 - Inputs are not case sensitive <br />
-Below are description of inputs, and examples <br />
 
 ## &CONTROL Section
 

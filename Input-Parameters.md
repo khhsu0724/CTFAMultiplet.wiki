@@ -6,7 +6,7 @@ The code won't check for input titles that are not described below, so please be
 - **SO**
   - **Spin orbit coupling (eV)** 
   *No defaults*
-  Specifies the strength of spin-orbit coupling in electron volts (eV).
+   Specifies the strength of spin-orbit coupling in electron volts (eV).
   
   
 - **SC1 = 1.0 0 0.1**

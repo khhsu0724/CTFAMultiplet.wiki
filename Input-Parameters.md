@@ -56,7 +56,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   - **Metal-to-ligand charge transfer energy (eV)**  
     *No defaults* <br />
   Specifies the energy related to metal-to-ligand charge transfer. <br />
-  If `EFFDEL = True`, then the code will calculate the value in the Hamiltonian, where `EFFDEL = E(d<sup>n</sup>) - E(d<sup>n-1</sup>L)`
+  If `EFFDEL = True`, then the code will calculate the value in the Hamiltonian, where `EFFDEL` = E(d<sup>n</sup>) - E(d<sup>n-1</sup>L)
 
 - **TPDZR = 1**
   - **Zr-related hopping parameter**  

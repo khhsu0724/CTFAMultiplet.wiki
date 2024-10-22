@@ -4,7 +4,8 @@ The code won't check for input titles that are not described below, so please be
 ## &CONTROL Section
 
 - **SO**
-  - **Spin orbit coupling (eV)** *No defaults*
+  - **Spin orbit coupling (eV)** 
+  *No defaults*
   Specifies the strength of spin-orbit coupling in electron volts (eV).
   
   

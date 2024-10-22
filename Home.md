@@ -1,5 +1,5 @@
-Welcome to the CTFAMultiplet wiki! <br \>
-Here are compile directives for different machines <br \>
+Welcome to the CTFAMultiplet wiki! <br />
+Here are compile directives for different machines <br />
 *Makefiles are coming soon!*
 
 

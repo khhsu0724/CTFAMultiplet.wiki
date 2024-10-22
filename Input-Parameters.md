@@ -177,8 +177,8 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   - **Residual convergence parameter for BiCGStab**  
     *default = 1e-8* <br />
    Specify the number if `solver = 4` and RIXS is enabled. <br />
-   **Important:** This is specifically the **squared norm** of the residual vector
-   *TODO: Jacobi preconditioner doesn't seem to work well here, any other options..?*
+   **Important:** This is specifically the **squared norm** of the residual vector <br />
+   *TODO: Jacobi preconditioner doesn't seem to work well here, any other options..?* <br />
 
 - **Edge = L**
   - **Absorption edge**  

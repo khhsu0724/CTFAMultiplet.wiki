@@ -160,6 +160,17 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
     *default = 0.1* <br />
   Specifies the energy absorption width in electron volts.
 
+- **niterCFE = 100**
+  - **Number of iterations in Continued Fraction Expansion**  
+    *default = 150* <br />
+   Specify the number if `solver = 4`
+
+- **CGTOL = 1e-10**
+  - **Residual convergence parameter for BiCGStab**  
+    *default = 1e-8* <br />
+   Specify the number if `solver = 4` and RIXS is enabled. <br />
+   **Important:** This is specifically the **squared norm** of the residual vector
+
 - **solver = 4**
   - **Solver method**  
     *default = 1* <br />

@@ -6,28 +6,33 @@ The code won't check for input titles that are not described below, so please be
 - **SO**
   - **Spin orbit coupling (eV)** <br />
     *No defaults* <br />
-   Specifies the strength of spin-orbit coupling in electron volts (eV).
-  
+   Specifies the strength of spin-orbit coupling in electron volts (eV). <br />
+   First number is for ligand 2p, second number is for transition metal 3d
   
 - **SC1 = 1.0 0 0.1**
-  - **F_0,2 for l = 1**  
-  A set of Slater integrals for the orbital angular momentum quantum number l = 1. The first value represents \(F_0\), the second and third values are \(F_2\).
+  - **F_0,2 for l = 1**  <br />
+    *No defaults* <br />
+  A set of Slater integrals for Ligand 2p orbitals. The first value represents \(F_0\), the second and third values are \(F_2\).
 
 - **SC2 = 4.5 0 0.189453 0 0.013078**
   - **F_0,2,4 for l = 2**  
-  A set of Slater integrals for the orbital angular momentum quantum number l = 2, representing \(F_0\), \(F_2\), and \(F_4\) values.
+    *No defaults* <br />
+  A set of Slater integrals for transition metal 2p orbitals, representing \(F_0\), \(F_2\), and \(F_4\) values.
 
 - **SC2EX = 4.5 0 0.202367 0 0.013981**
   - **Exchange Slater integrals for l = 2**  
-  Similar to `SC2`, but this set of parameters represents the exchange Slater integrals for \(l = 2\).
+    *No defaults* <br />
+  Similar to `SC2`, but this set of parameters represents the exchange Slater integrals for \(l = 2\) in the core-hole state.
 
 - **FG = 4.5 4.315 5.807 2.454**
-  - **F values for Slater integrals**  
+  - **F^0,G^1,F^2,G^2**  
+    *No defaults* <br />
   Represents a set of values for the \(F\) integrals used in the computational model.
 
 - **HFscale = 1.0**
   - **Hartree-Fock scaling factor**  
-  Defines the scaling factor for the Hartree-Fock method calculations. Default is `1.0`.
+    *default = 1.0* <br />
+  Defines the scaling factor for the *SC2* and *SC2EX*.
 
 - **CF = 0 0 1.2 1.2 1.2**
   - **Crystal field splitting parameters**  

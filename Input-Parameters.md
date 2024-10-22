@@ -1,7 +1,8 @@
 This code uses QuantumEspresso style inputs. Below are description of inputs, and examples <br />
 - A section is denoted by &, and comments are # <br />
-- The code won't check for input titles that are not described below, so please be careful! <br />
 - Inputs are not case sensitive <br />
+- Inputs with multiple numbers are delimited by space <br />
+- The code won't check for input titles that are not described below, so please be careful! <br />
 
 ## &CONTROL Section
 
@@ -17,7 +18,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   A set of Slater integrals for Ligand 2p orbitals. The first value represents \(F<sub>0</sub>\), the second and third values are \(F<sub>2</sub>\).
 
 - **SC2 = 4.5 0 0.189453 0 0.013078**
-  - **F<sub>0,2,4</sub> for l = 2**  
+  - **F<sub>0,2,4</sub> for l = 2**    <br />
     *No defaults* <br />
   A set of Slater integrals for transition metal 2p orbitals, representing \(F<sub>0</sub>\), \(F<sub>2</sub>\), and \(F<sub>4</sub>\) values. 
 
@@ -102,16 +103,28 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 
 - **Coordination = "Square Planar"**
   - **Coordination geometry**  
-  Defines the coordination geometry of the atomic sites. The default is no coordination, but in this case, it's "Square Planar."
+    *default = none* <br />
+  Defines the coordination geometry of the atomic sites, if empty then no ligand is chosen <br />
+  User can define their own cluster at cluster.hpp and hilbert.cpp::assign_cluster <br />
+  Also see `HYBMAT` for custom hybridization matrix <br />
+    - `coordination =  or none or ion`: Only transition metal
+    - `coordination = square planar or sqpl`: one oxygen per x & y direction
+    - `coordination = octahedral or oct`: one oxygen in x & y & z direction
 
 - **Sites = 1**
   - **Number of atomic sites**  
-  Specifies the number of atomic sites. The default value is 1.
+    *default = 1* <br />
+  Anything beyond 1 is not yet tested.
 
 - **Holes = 3**
   - **Number of holes**  
-  Defines the number of electronic holes in the system.
+    *default = none* <br />
+  Defines the number of holes in the system.
 
+- **HYBMAT = 3**
+  - **Custom hybridization matrix, input with filepath**  
+    *default = none* <br />
+  See hybmat.txt for example and how to use.
 ---
 
 ## &PHOTON Section
@@ -124,13 +137,12 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   - **Resonant inelastic X-ray scattering flag**  
   If set to `true`, computes the resonant inelastic X-ray scattering (RIXS) spectrum.
 
-- **pvin = 1 0 0**
+- **pvin = 1 1 1**
   - **Polarization vector for incident photons**  
-  Defines the polarization vector for incident photons. The values represent the vector components in the x, y, and z directions.
-
-- **pvout = 0 1 0**
+  Defines the polarization vector for incident photons. 
+- **pvout = 1 1 1**
   - **Polarization vector for outgoing photons**  
-  Defines the polarization vector for outgoing photons. The values represent the vector components in the x, y, and z directions.
+  Defines the polarization vector for outgoing photons.
 
 - **epsloss = 1**
   - **Energy loss (eV)**  

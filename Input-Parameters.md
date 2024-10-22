@@ -16,17 +16,17 @@ Below are description of inputs, and examples <br />
   A set of Slater integrals for Ligand 2p orbitals. The first value represents \(F_0\), the second and third values are \(F_2\).
 
 - **SC2 = 4.5 0 0.189453 0 0.013078**
-  - **F_0,2,4 for l = 2**  
+  - **F<sub>0,2,4</sub> for l = 2**  
     *No defaults* <br />
-  A set of Slater integrals for transition metal 2p orbitals, representing \(F_0\), \(F_2\), and \(F_4\) values.
+  A set of Slater integrals for transition metal 2p orbitals, representing \(F_0\), \(F_2\), and \(F_4\) values. <br \>
 
 - **SC2EX = 4.5 0 0.202367 0 0.013981**
-  - **Exchange Slater integrals for l = 2**  
+  - **F<sub>0,2,4</sub> for l = 2**  
     *No defaults* <br />
   Similar to `SC2`, but this set of parameters represents the exchange Slater integrals for \(l = 2\) in the core-hole state.
 
 - **FG = 4.5 4.315 5.807 2.454**
-  - **F^0,G^1,F^2,G^2**  
+  - **F<sup>0<\sup>,G<sup>1<\sup>,F<sup>2<\sup>,G<sup>3<\sup>**  
     *No defaults* <br />
   Represents a set of values for the \(F\) integrals used in the computational model.
 
@@ -39,7 +39,7 @@ Below are description of inputs, and examples <br />
   - **Crystal field splitting parameters**  
     *No defaults* <br />
   Defines the crystal field parameters *in hole language* <br />
-  d_{x^2_y^2}
+  d<sub>x<sup>2<\sup>_y<sup>2<\sup><\sub>
 
 - **tpd = 0.6**
   - **Hopping parameter between transition metal and ligand (eV)**  

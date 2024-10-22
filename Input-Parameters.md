@@ -129,53 +129,72 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 
 ## &PHOTON Section
 
-- **XAS = false**
+- **XAS = true**
   - **X-ray absorption spectrum flag**  
+    *default = false* <br />
   If set to `true`, computes the X-ray absorption spectrum (XAS).
 
 - **RIXS = true**
   - **Resonant inelastic X-ray scattering flag**  
+    *default = false* <br />
   If set to `true`, computes the resonant inelastic X-ray scattering (RIXS) spectrum.
 
 - **pvin = 1 1 1**
   - **Polarization vector for incident photons**  
+    *default = 0 0 0* <br />
   Defines the polarization vector for incident photons. 
 - **pvout = 1 1 1**
   - **Polarization vector for outgoing photons**  
+    *default = 0 0 0* <br />
   Defines the polarization vector for outgoing photons.
 
-- **epsloss = 1**
-  - **Energy loss (eV)**  
+- **epsloss = 0.1**
+  - **Broadening in the loss energy direction (eV)**  
+    *default = 0.1* <br />
   Specifies the energy loss in the RIXS spectrum in electron volts.
 
 - **epsab = 0.1**
-  - **Energy absorption (eV)**  
+  - **Broadening in the absorption energy direction (eV)**  
+    *default = 0.1* <br />
   Specifies the energy absorption width in electron volts.
 
 - **solver = 4**
   - **Solver method**  
-  Specifies the solver method to use. `4` corresponds to a particular solver type.
+    *default = 1* <br />
+    - `solver = 1`: Evaluate matrix element exactly, output *exact* peaks in XAS & RIXS
+    - `solver = 2`: Evaluate Kramers-Heisenberg Normally, outputs a matrix nedos * nedos
+    - `solver = 3`: Do both 1 and 2
+    - `solver = 4`: Iterative method. XAS will use Continued Fraction Expansion (CFE). RIXS uses BiCGStab + CFE
 
 - **Edge = L**
   - **Absorption edge**  
-  Specifies the absorption edge to be used in the XAS or RIXS calculations. `L` refers to the L-edge.
+    *default = None* <br />
+  Specifies the absorption edge to be used in the XAS or RIXS calculations. <br />
+    - `edge = L`: performs absorption on transition metal *L* edge
+    - `edge = K`: performs absorption on all ligand *K* edge
 
 - **NEDOS = 2000**
   - **Number of energy bins**  
-  Defines the number of bins for either the XAS or RIXS calculation, depending on which is enabled.
+    *default = 1000* <br />
+  Defines the number of bins for either the XAS or RIXS calculation, depending on `solver` selection
 
 - **AB = -25 25**
   - **Energy range (eV)**  
-  Specifies the energy range for the spectrum, in electron volts.
+    *default = -20 20* <br />
+  2 values, Specifies the absorption energy range for XAS.
 
 - **ABMAX = 30**
-  - **Maximum energy**  
-  Sets an auto-determined start for the energy range, overriding the `AB` value.
+  - **energy range for absorption energy**  
+    *default = -1* <br />
+  Sets absorption energy range, starting from the lowest excitation energy  <br />
+  overrides the `AB` value.
 
 - **INCIDENT = -1 1 2**
-  - **Incident energy configuration**  
-  Specifies the start, end, and number of points for the incident photon energy.
-
+  - **Incident energy for RIXS**  
+    *default = 0 0 0* <br />
+  This is specifically for `solver = 4` <br />
+    -If the 3<sup>rd</sup> value >= 0, then the inputs are: E<sub>min</sub>, E<sub>max</sub>, number of points <br />
+    -If the 3<sup>rd</sup> value = -1, then the code will automatically determine the starting point of the incident energy to the first excitation. <br /> Inputs are now: energy range, number of points, -1
 - **EM = 8**
   - **Maximum energy loss (eV)**  
   Sets the maximum energy loss in electron volts for the spectrum calculation.

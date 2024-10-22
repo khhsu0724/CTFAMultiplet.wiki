@@ -1,7 +1,8 @@
 Welcome to the CTFAMultiplet wiki! <br />
+
+## How to compile this code
 Here are compile directives for different machines <br />
 *Makefiles are coming soon!*
-
 
 1. Compile with this command on MAC
 ```console

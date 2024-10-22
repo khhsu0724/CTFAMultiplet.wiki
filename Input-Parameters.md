@@ -37,7 +37,9 @@ Below are description of inputs, and examples <br />
 
 - **CF = 0 0 1.2 1.2 1.2**
   - **Crystal field splitting parameters**  
-  Defines the crystal field parameters, which affect the electronic structure in materials.
+    *No defaults* <br />
+  Defines the crystal field parameters *in hole language* <br />
+  d_{x^2_y^2}
 
 - **tpd = 0.6**
   - **Hopping parameter between transition metal and ligand (eV)**  

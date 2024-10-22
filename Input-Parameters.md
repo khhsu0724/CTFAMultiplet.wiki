@@ -160,6 +160,14 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
     *default = 0.1* <br />
   Specifies the energy absorption width in electron volts.
 
+- **solver = 4**
+  - **Solver method**  
+    *default = 1* <br />
+    - `solver = 1`: Evaluate matrix element exactly, output *exact* peaks in XAS & RIXS
+    - `solver = 2`: Evaluate Kramers-Heisenberg Normally, outputs a matrix nedos * nedos
+    - `solver = 3`: Do both 1 and 2
+    - `solver = 4`: Iterative method. XAS will use Continued Fraction Expansion (CFE). RIXS uses BiCGStab + CFE
+
 - **niterCFE = 100**
   - **Number of iterations in Continued Fraction Expansion**  
     *default = 150* <br />
@@ -170,14 +178,6 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
     *default = 1e-8* <br />
    Specify the number if `solver = 4` and RIXS is enabled. <br />
    **Important:** This is specifically the **squared norm** of the residual vector
-
-- **solver = 4**
-  - **Solver method**  
-    *default = 1* <br />
-    - `solver = 1`: Evaluate matrix element exactly, output *exact* peaks in XAS & RIXS
-    - `solver = 2`: Evaluate Kramers-Heisenberg Normally, outputs a matrix nedos * nedos
-    - `solver = 3`: Do both 1 and 2
-    - `solver = 4`: Iterative method. XAS will use Continued Fraction Expansion (CFE). RIXS uses BiCGStab + CFE
 
 - **Edge = L**
   - **Absorption edge**  

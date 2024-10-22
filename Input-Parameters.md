@@ -194,7 +194,8 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
     *default = 0 0 0* <br />
   This is specifically for `solver = 4` <br />
     -If the 3<sup>rd</sup> value >= 0, then the inputs are: E<sub>min</sub>, E<sub>max</sub>, number of points <br />
-    -If the 3<sup>rd</sup> value = -1, then the code will automatically determine the starting point of the incident energy to the first excitation. <br /> Inputs are now: energy range, number of points, -1
+    -If the 3<sup>rd</sup> value = -1, then the code will automatically determine the starting point of the incident energy to the first excitation. Inputs are now: energy range, number of points, -1
 - **EM = 8**
   - **Maximum energy loss (eV)**  
-  Sets the maximum energy loss in electron volts for the spectrum calculation.
+    *default = 15* <br />
+  Sets the maximum energy loss in electron volts RIXS calculation.

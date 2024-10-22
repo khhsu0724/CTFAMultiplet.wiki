@@ -1,5 +1,6 @@
 This code uses QuantumEspresso style inputs, where a section is denoted by &, and comments are # <br />
-The code won't check for input titles that are not described below, so please be careful! <br />
+- The code won't check for input titles that are not described below, so please be careful! <br />
+- Inputs are not case sensitive <br />
 Below are description of inputs, and examples <br />
 
 ## &CONTROL Section
@@ -54,7 +55,7 @@ Below are description of inputs, and examples <br />
 - **MLCT = 3.5**
   - **Metal-to-ligand charge transfer energy (eV)**  
     *No defaults* <br />
-  Specifies the energy related to metal-to-ligand charge transfer. <br \>
+  Specifies the energy related to metal-to-ligand charge transfer. <br />
   If `EFFDEL = True`
 
 - **TPDZR = 1**

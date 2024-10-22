@@ -1,9 +1,10 @@
-This code uses QuantumEspresso style inputs, where a section is denoted by &, and comments are #
-The code won't check for input titles that are not described below, so please be careful!
+This code uses QuantumEspresso style inputs, where a section is denoted by &, and comments are # <br />
+The code won't check for input titles that are not described below, so please be careful! <br />
+Below are description of inputs, and examples <br />
 
 ## &CONTROL Section
 
-- **SO**
+- **SO = 10.0**
   - **Spin orbit coupling (eV)** <br />
     *No defaults* <br />
    Specifies the strength of spin-orbit coupling in electron volts (eV). <br />

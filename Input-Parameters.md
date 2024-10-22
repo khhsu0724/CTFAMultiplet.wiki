@@ -56,21 +56,35 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   - **Metal-to-ligand charge transfer energy (eV)**  
     *No defaults* <br />
   Specifies the energy related to metal-to-ligand charge transfer. <br />
+  If `EFFDEL = False`, then the raw value is inserted in the Hamiltonian
   If `EFFDEL = True`, then the code will calculate the value in the Hamiltonian, where `EFFDEL` = E(d<sup>n</sup>) - E(d<sup>n-1</sup>L)
 
-- **TPDZR = 1**
-  - **Zr-related hopping parameter**  
-  Defines the hopping parameter related to Zr atoms.
+- **EFFDEL = True**
+  - **Use effective delta or not**  
+    *default = True* <br />
+    See `MLCT`
+
+- **tpdzr = 1**
+  - **Hybridization strength between d<sub>z<sup>2</sup></sub> and p<sub>xx</sub>, p<sub>yy</sub> orbitals**  
+    *default = 0.25* <br />
+  This value should be set to 0.25 of `tpd` (See reference) if there is apical oxygen <br />
+  If no apical oxygen, then 1 might be better (Unless you are modeling cuprates, for example). <br />
+  See `&CELL`, `Coordination`
+
+- **sigpi = 0.5**
+  - **Bonding strength ration between sigma and pi bonds**  
+    *defaults = 0.5* <br />
 
 - **DIAG = 4**
   - **Diagonalization method selector**  
-  Specifies the type of diagonalization method to use. The value `4` indicates a specific diagonalization technique.
+    *defaults = 2* <br />
+    - Test  
 
-- **EXNEV = 4500**
+- **EXNEV = 10**
   - **Excited state maximum number of eigenvalues**  
   Defines the maximum number of eigenvalues to compute for excited states. 
 
-- **GSNEV = 1000**
+- **GSNEV = 10**
   - **Ground state maximum number of eigenvalues**  
   Specifies the number of eigenvalues for the ground state calculation.
 

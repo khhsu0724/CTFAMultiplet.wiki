@@ -15,7 +15,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **SC1 = 1.0 0 0.1**
   - **F<sub>0,1,2</sub> for l = 1**  <br />
     *No defaults* <br />
-  A set of Slater integrals for Ligand 2p orbitals. The first value represents \(F<sub>0</sub>\), the second and third values are \(F<sub>2</sub>\).  <br />
+  A set of Slater integrals for Ligand 2p orbitals. The first value represents \(F<sub>0</sub>\), the third values are \(F<sub>2</sub>\).  <br />
   Usually F<sub>odd_number</sub> is not allowed. Same applies to `SC2` and `SC2EX`
 
 - **SC2 = 4.5 0 0.189453 0 0.013078**

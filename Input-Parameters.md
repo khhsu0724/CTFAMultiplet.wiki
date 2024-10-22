@@ -33,7 +33,7 @@ Below are description of inputs, and examples <br />
 - **HFscale = 1.0**
   - **Hartree-Fock scaling factor**  
     *default = 1.0* <br />
-  Defines the scaling factor for the *SC2* and *SC2EX*.
+  Defines the scaling factor for the `SC2` and `SC2EX`.
 
 - **CF = 0 0 1.2 1.2 1.2**
   - **Crystal field splitting parameters**  
@@ -43,15 +43,19 @@ Below are description of inputs, and examples <br />
 
 - **tpd = 0.6**
   - **Hopping parameter between transition metal and ligand (eV)**  
-  Represents the hopping parameter \(t_{pd}\) between a transition metal and its ligand in electron volts.
+    *No defaults* <br />
+  Represents the hopping parameter \(t<sub>pd</sub>\) between a transition metal and its ligand in electron volts.
 
 - **tpp = 0**
   - **Hopping parameter between ligands (eV)**  
-  The hopping parameter \(t_{pp}\) between ligands, defined in electron volts.
+    *No defaults* <br />
+  The hopping parameter \(t<sub>pp</sub>\) between ligands, defined in electron volts.
 
 - **MLCT = 3.5**
   - **Metal-to-ligand charge transfer energy (eV)**  
-  Specifies the energy related to metal-to-ligand charge transfer.
+    *No defaults* <br />
+  Specifies the energy related to metal-to-ligand charge transfer. <br \>
+  If `EFFDEL = True`
 
 - **TPDZR = 1**
   - **Zr-related hopping parameter**  

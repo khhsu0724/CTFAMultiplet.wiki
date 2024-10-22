@@ -78,18 +78,22 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **DIAG = 4**
   - **Diagonalization method selector**  
     *defaults = 2* <br />
-    - Test  
-
-- **EXNEV = 10**
-  - **Excited state maximum number of eigenvalues**  
-  Defines the maximum number of eigenvalues to compute for excited states. 
+    - `diag = 1`: DGEES
+    - `diag = 2`: DSYEV, default if matrix size <= 2000
+    - `diag = 3`: DSYEVR
+    - `diag = 4`: ARPACK, default if matrix size >= 100000, requires `EXNEV` and `GSNEV`
 
 - **GSNEV = 10**
-  - **Ground state maximum number of eigenvalues**  
-  Specifies the number of eigenvalues for the ground state calculation.
+  - **Ground state eigenvalues**  
+  Only matters if `diag = 4`
+
+- **EXNEV = 10**
+  - **Excited state (Core-hole) eigenvalues**  
+  Only matters if `diag = 4`
 
 - **OVERWRITE = True**
   - **Overwrite photon file**  
+    *default = False* <br />
   If set to `True`, allows overwriting of existing photon files in the directory.
 
 ---

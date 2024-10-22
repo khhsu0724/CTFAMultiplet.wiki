@@ -124,7 +124,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **HYBMAT = 3**
   - **Custom hybridization matrix, input with filepath**  
     *default = none* <br />
-  See hybmat.txt for example and how to use.
+  See tmat-example.txt for example and how to use.
 ---
 
 ## &PHOTON Section

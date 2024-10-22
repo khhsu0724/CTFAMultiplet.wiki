@@ -1,8 +1,12 @@
+This code uses QuantumEspresso style inputs, where a section is denoted by &, and comments are #
+The code won't check for input titles that are not described below, so please be careful!
+
 ## &CONTROL Section
 
-- **SO = 9.76**
+- **SO**
   - **Spin orbit coupling (eV)**  
-  Specifies the strength of spin-orbit coupling in electron volts (eV). This affects the interaction between a particle's spin and its orbital motion.
+  Specifies the strength of spin-orbit coupling in electron volts (eV).
+  
   
 - **SC1 = 1.0 0 0.1**
   - **F_0,2 for l = 1**  

@@ -1,5 +1,5 @@
 This code uses QuantumEspresso style inputs. Below are description of inputs, and examples <br />
-- where a section is denoted by &, and comments are # <br />
+- A section is denoted by &, and comments are # <br />
 - The code won't check for input titles that are not described below, so please be careful! <br />
 - Inputs are not case sensitive <br />
 
@@ -19,7 +19,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **SC2 = 4.5 0 0.189453 0 0.013078**
   - **F<sub>0,2,4</sub> for l = 2**  
     *No defaults* <br />
-  A set of Slater integrals for transition metal 2p orbitals, representing \(F<sub>0</sub>\), \(F<sub>2</sub>\), and \(F<sub>4</sub>\) values. <br \>
+  A set of Slater integrals for transition metal 2p orbitals, representing \(F<sub>0</sub>\), \(F<sub>2</sub>\), and \(F<sub>4</sub>\) values. 
 
 - **SC2EX = 4.5 0 0.202367 0 0.013981**
   - **F<sub>0,2,4</sub> for l = 2**  
@@ -56,7 +56,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   - **Metal-to-ligand charge transfer energy (eV)**  
     *No defaults* <br />
   Specifies the energy related to metal-to-ligand charge transfer. <br />
-  If `EFFDEL = True`
+  If `EFFDEL = True`, then the code will calculate the value in the Hamiltonian, where `EFFDEL = E(d<sup>n</sup>) - E(d<sup>n-1</sup>L)`
 
 - **TPDZR = 1**
   - **Zr-related hopping parameter**  

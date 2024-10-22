@@ -187,7 +187,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   - **energy range for absorption energy**  
     *default = -1* <br />
   Sets absorption energy range, starting from the lowest excitation energy  <br />
-  overrides the `AB` value.
+  overrides the `AB` value. If `abmax = -1` then this option is disabled
 
 - **INCIDENT = -1 1 2**
   - **Incident energy for RIXS**  

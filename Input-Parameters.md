@@ -102,14 +102,14 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 ## &CELL Section
 
 - **Coordination = "Square Planar"**
-  - **Coordination geometry**  
-    *default = none* <br />
+  - **Coordination geometry, string closed by quotation marks**  
+    *default = ""* <br />
   Defines the coordination geometry of the atomic sites, if empty then no ligand is chosen <br />
   User can define their own cluster at cluster.hpp and hilbert.cpp::assign_cluster <br />
   Also see `HYBMAT` for custom hybridization matrix <br />
-    - `coordination =  or none or ion`: Only transition metal
-    - `coordination = square planar or sqpl`: one oxygen per x & y direction
-    - `coordination = octahedral or oct`: one oxygen in x & y & z direction
+    - `coordination = "" or "none" or "ion"`: Only transition metal
+    - `coordination = "square planar" or "sqpl"`: one oxygen per x & y direction
+    - `coordination = "octahedral" or "oct"`: one oxygen in x & y & z direction
 
 - **Sites = 1**
   - **Number of atomic sites**  

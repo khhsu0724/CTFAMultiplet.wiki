@@ -11,7 +11,7 @@ Below are description of inputs, and examples <br />
    First number is for ligand 2p, second number is for transition metal 3d
   
 - **SC1 = 1.0 0 0.1**
-  - **F_0,2 for l = 1**  <br />
+  - **F<sub>0,2</sub> for l = 1**  <br />
     *No defaults* <br />
   A set of Slater integrals for Ligand 2p orbitals. The first value represents \(F_0\), the second and third values are \(F_2\).
 

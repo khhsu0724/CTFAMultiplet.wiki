@@ -70,7 +70,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **tpdzr = 1**
   - **Hybridization strength between d<sub>z<sup>2</sup></sub> and p<sub>xx</sub>, p<sub>yy</sub> orbitals**  
     *default = 0.25* <br />
-  This value should be set to 0.25 of `tpd` [1](https://books.google.com/books?hl=en&lr=&id=4jQOBwFFq2cC&oi=fnd&pg=PP1&dq=electronic+structure+harrison&ots=SmCuGMaBzh&sig=D9Apiguh6NdiNHQuwhgk46XHlBw#v=onepage&q=electronic%20structure%20harrison&f=false) if there is apical oxygen <br />
+  This value should be set to 0.25 of `tpd` <sup>[1](https://books.google.com/books?hl=en&lr=&id=4jQOBwFFq2cC&oi=fnd&pg=PP1&dq=electronic+structure+harrison&ots=SmCuGMaBzh&sig=D9Apiguh6NdiNHQuwhgk46XHlBw#v=onepage&q=electronic%20structure%20harrison&f=false)</sup> if there is apical oxygen <br />
   If no apical oxygen, then 1 might be better (Unless you are modeling cuprates, for example). <br />
   See `&CELL`, `Coordination` <br />
   [1]: Harrison, W. A. (2012). Electronic structure and the properties of solids. Ch. 19

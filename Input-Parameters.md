@@ -70,9 +70,10 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **tpdzr = 1**
   - **Hybridization strength between d<sub>z<sup>2</sup></sub> and p<sub>xx</sub>, p<sub>yy</sub> orbitals**  
     *default = 0.25* <br />
-  This value should be set to 0.25 of `tpd` (See reference) if there is apical oxygen <br />
+  This value should be set to 0.25 of `tpd` [1] if there is apical oxygen <br />
   If no apical oxygen, then 1 might be better (Unless you are modeling cuprates, for example). <br />
-  See `&CELL`, `Coordination`
+  See `&CELL`, `Coordination` <br />
+  [1]: Harrison, W. A. (2012). Electronic structure and the properties of solids: the physics of the chemical bond. Ch. 19
 
 - **sigpi = 0.5**
   - **Bonding strength ration between sigma and pi bonds**  

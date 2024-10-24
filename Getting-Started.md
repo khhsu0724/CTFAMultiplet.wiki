@@ -33,12 +33,11 @@ CC -std=c++1y -mkl="parallel" -O3 -fopenmp -ffast-math -march=native -o main mai
 ```
 Using arpack in Cori is a bit complicated, you will need to install your own arpack with ico_c_binding and link it to the compiler, for example:
 ```console
-module load cpu # For Perlmutter 
 -mkl="parallel" ==> flag if you want to use mkl
 CC -I${INSTALL_DIR}/include -L${INSTALL_DIR}/lib64 -larpack -std=c++1y -O3 -fopenmp -ffast-math -o main main.cpp diagonalize.cpp gaunt.cpp hilbert.cpp multiplet.cpp photon.cpp helper.cpp cluster.cpp
 export LD_LIBRARY_PATH=${INSTALL_DIR}/lib64:$LD_LIBRARY_PATH
-!! Use srun, don't run it plainly
 ```
+* Things are a bit unstable on NERSC, please reach out to me if you encounter any problems *
 
 Compile it in Sherlock with MKL
 ```console

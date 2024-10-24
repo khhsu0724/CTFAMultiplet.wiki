@@ -32,7 +32,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **FG = 4.5 4.315 5.807 2.454**
   - **F<sup>0</sup>,G<sup>1</sup>,F<sup>2</sup>,G<sup>3</sup>**  
     *No defaults* <br />
-  Represents a set of values for the \(F\) integrals used in the computational model.
+  Represents a set of values for the \(F\) integrals used core-hole valence-hole Coulomb interaction.
 
 - **HFscale = 1.0**
   - **Hartree-Fock scaling factor**  

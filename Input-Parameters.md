@@ -174,7 +174,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - **niterCFE = 100**
   - **Number of iterations in Continued Fraction Expansion**  
     *default = 150* <br />
-   Specify the number if `solver = 4`
+   Specify the number if `solver = 4`, see [this publication](https://link.aps.org/doi/10.1103/PhysRevLett.59.2999) for the algorithm
 
 - **CGTOL = 1e-10**
   - **Residual convergence parameter for BiCGStab**  

@@ -2,7 +2,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 - A section is denoted by &, and comments are # <br />
 - Inputs are not case sensitive <br />
 - Inputs with multiple numbers are delimited by space <br />
-- The code won't check for input titles that are not described below, so please be careful! <br />
+- The code won't check for input titles that are incorrect, so please be careful! <br />
 
 ## &CONTROL Section
 

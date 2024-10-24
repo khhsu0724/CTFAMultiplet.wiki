@@ -169,6 +169,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
     - `solver = 2`: Evaluate Kramers-Heisenberg Normally, outputs a matrix nedos * nedos
     - `solver = 3`: Do both 1 and 2
     - `solver = 4`: Iterative method. XAS will use Continued Fraction Expansion (CFE). RIXS uses BiCGStab + CFE
+   4 is highly recommended for (fake) parallelization over incident energies and polarizations for large problems
 
 - **niterCFE = 100**
   - **Number of iterations in Continued Fraction Expansion**  

@@ -1,8 +1,9 @@
 Welcome to the CTFAMultiplet wiki! <br />
 
 ## How to compile this code
-Here are compile directives for different machines <br />
-*Makefiles are coming soon!*
+Makefiles or direct compilation are both possible <br />
+Proper linking to arpack and lapack libraries are needed in the Makefile <br />
+Here direct compile directives for different machines <br />
 
 1. Compile with this command on MAC
 ```console

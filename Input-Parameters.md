@@ -6,11 +6,12 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 
 ## &CONTROL Section
 
-- **SO = 10.0**
+- **SO = 10.0 0.01 0.01**
   - **Spin orbit coupling (eV)** <br />
     *No defaults* <br />
    Specifies the strength of spin-orbit coupling in electron volts (eV). <br />
-   First number is for ligand 2p, second number is for transition metal 3d
+   First number is for ligand 2p, second number is for transition metal 3d <br />
+   third number is for core-hole state in 3d orbital, if not specified it will be set to the second value.
   
 - **SC1 = 1.0 0 0.1**
   - **F<sub>0,1,2</sub> for l = 1**  <br />
@@ -216,3 +217,8 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   - **Maximum energy loss (eV)**  
     *default = 15* <br />
   Sets the maximum energy loss in electron volts RIXS calculation.
+
+- **CROSS = FALSE**
+  - Cross polarization for RIXS
+    *default = false* <br />
+  Enables or disable cross polarization for RIXS calculation

@@ -219,6 +219,6 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   Sets the maximum energy loss in electron volts RIXS calculation.
 
 - **CROSS = FALSE**
-  - Cross polarization for RIXS
+  - **Cross polarization for RIXS** <br />
     *default = false* <br />
   Enables or disable cross polarization for RIXS calculation

@@ -1,10 +1,17 @@
 Welcome to the CTFAMultiplet wiki! <br />
 
 ## How to compile this code
+
+### Prerequisites
+Under construction...
+
+### Compiling with make or cmake
 Makefiles or direct compilation are both possible <br />
 Proper linking to arpack and lapack libraries are needed in the Makefile <br />
-Here direct compile directives for different machines <br />
 
+
+## Command line examples for compiling
+Here are some direct compile directives for different machines <br />
 1. Compile with this command on MAC
 ```console
 g++ -pedantic -llapack -larpack -lblas -std=c++1y -O3 -ffast-math -march=native -o main main.cpp diagonalize.cpp gaunt.cpp hilbert.cpp multiplet.cpp photon.cpp helper.cpp cluster.cpp

@@ -15,6 +15,7 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
   
 - **SC1 = 1.0 0 0.1**
   - **F<sub>0,1,2</sub> for l = 1**  <br />
+  - **or F<sup>0,1,2</sup> for l = 1 (if input values are larger than 1)**<br />
     *No defaults* <br />
   A set of Slater integrals for Ligand 2p orbitals. The first value represents \(F<sub>0</sub>\), the third value are \(F<sub>2</sub>\).  <br /> Same applies to `SC2` and `SC2EX` <br />
   Usually F<sub>odd_number</sub> is not allowed. <br />
@@ -22,11 +23,13 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 
 - **SC2 = 4.5 0 0.189453 0 0.013078**
   - **F<sub>0,1,2,3,4</sub> for l = 2**    <br />
+  - **or F<sup>0,1,2,3,4</sup> for l = 2 (if input values are larger than 1)** <br />
     *No defaults* <br />
   A set of Slater integrals for transition metal 2p orbitals, representing \(F<sub>0</sub>\), \(F<sub>2</sub>\), and \(F<sub>4</sub>\) values. 
 
 - **SC2EX = 4.5 0 0.202367 0 0.013981**
   - **F<sub>0,1,2,3,4</sub> for l = 2**  
+  - **or F<sup>0,1,2,3,4</sup> for l = 2 (if input values are larger than 1)** <br />
     *No defaults* <br />
   Similar to `SC2`, but this set of parameters represents the exchange Slater integrals for \(l = 2\) in the core-hole state.
 

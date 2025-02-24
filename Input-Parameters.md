@@ -187,6 +187,12 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
    **Important:** This is specifically the **squared norm** of the residual vector <br />
    *TODO: Jacobi preconditioner doesn't seem to work well here, any other options..?* <br />
 
+- **precond = 0**
+  - **Preconditioners for conjugate gradient algorithm**  
+    *default = 0* <br />
+    - `precond = 0`: No preconditioner will be used
+    - `precond = 1`: Supply the solved vector from previous incident energy as initial guess. This can be used for very dense RIXS calculations, but not well benchmarked/tested.
+
 - **Edge = L**
   - **Absorption edge**  
     *default = None* <br />

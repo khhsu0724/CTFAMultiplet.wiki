@@ -98,7 +98,8 @@ This code uses QuantumEspresso style inputs. Below are description of inputs, an
 
 - **EXNEV = 10**
   - **Excited state (Core-hole) eigenvalues**  
-  Only matters if `diag = 4`
+  Only matters if `diag = 4` <br />
+  In the case for `diag = 4` and `solver = 4`, users can set EXNEV <= 0 to skip diagonalization of core-hole state
 
 - **OVERWRITE = True**
   - **Overwrite photon file**  
